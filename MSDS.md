@@ -1,6 +1,6 @@
-# 试剂柜 MSDS 查询
+# 试剂柜安全技术说明书（MSDS）
 
-选择柜层，点 **中文 SDS** 或 **英文 SDS** 查看参考说明书。点 **SDS 查询** 可按厂商货号查找。浏览器的“在页面中查找”可搜索品名或 CAS 号。
+点选柜层后，点试剂旁的产品名或 **中文 SDS**、**英文 SDS** 可直接打开说明书。也可以在浏览器中按品名、CAS 号或货号查找。
 
 ## 柜位索引
 
@@ -13,9 +13,9 @@
 | **冰箱（−4）** | [顶层](#冰箱负4度顶层)　·　[第三层](#冰箱负4度第三层)　·　[第五层](#冰箱负4度第五层) |
 | **冰箱（−20）** | [第一层](#冰箱负20度第一层)　·　[第二层](#冰箱负20度第二层)　·　[第三层](#冰箱负20度第三层) |
 
-**先核对瓶签。** 右栏列出参考产品。厂家、货号、浓度、溶剂及稳定剂均相符时，才可将对应厂商的最新版说明书用于该瓶。标为“仅组分”的文件只适用于所列组分。
+**使用前请先核对瓶签。** 右栏是厂家参考产品，不能证明柜内实物的身份。请按厂家、货号、成分、浓度和溶剂选择对应的最新版 SDS。标有“仅组分”的文件不代表整盒产品。
 
-共 15 个柜位、185 条记录。柜位来自原表，仅用于查找。更新于 2026 年 12 月 23 日。
+共 15 个柜位、185 条记录。柜位仅用于定位。未列出说明书的样品，请向提供方索取原始安全资料。
 
 ## 黄柜顶层
 
@@ -23,15 +23,15 @@
 | --- | --- |
 | **乙腈**<br>UHPLC<br>CAS 75-05-8 | 默克 103725，UHPLC-MS 级<br>[中文 SDS](<https://www.merckmillipore.com/Web-CL-Site/es_ES/-/CLP/ShowDocument-File?Country=CN&DocumentId=103725_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=304593125&Language=ZH&Origin=PDP&ProductSKU=MDA_CHEM-103725>) |
 | **三乙胺**<br>分析纯<br>CAS 121-44-8 | 阿拉丁 T103285，分析纯 ≥99%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/T103285-CN_e0a5d5637727bb69c0c8e533928050b3.pdf?t=202512242130>) |
-| **PQ-K1样品** | 按样品编号向提供方索取配方对应的安全资料。<br>[SDS 查询](#厂商查询) |
+| **PQ-K1样品** | 内部样品代号，成分及配比未提供。 |
 | **二甲胺**<br>CAS 124-40-3 | **候选**<br>仅供无水加压气体参考，溶液不适用。<br>迈瑞达，二甲胺气体<br>[中文 SDS](<https://www.mreda.com.cn/upload/0230/124-40-3.pdf>) |
 | **正庚烷**<br>分析纯<br>CAS 142-82-5 | 阿拉丁 H108112，≥99%（GC）<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/H108112-CN_1bf5f9a9f631f08b52b7b9a14b3eb67f.pdf?t=202604161007>) |
 | **甲胺水溶液**<br>分析纯<br>CAS 74-89-5 | 原浓度未注明。<br>阿拉丁 M102702，40%（质量分数）水溶液<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/M102702-CN_23a07ce95a5b0a178bd4f8ce8ba1649e.pdf?t=202511302029>) |
-| **二甲苯**<br>分析纯<br>原填 CAS 1330-2-20-7 | 原表编号有误。请按瓶签上的异构体名称和货号查询。<br>[SDS 查询](#厂商查询) |
+| **二甲苯**<br>分析纯<br>原填 CAS 1330-2-20-7 | 原表 CAS 格式有误。下列文件只适用于混合二甲苯。<br>[阿拉丁 X139941 · CAS 1330-20-7 · 中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/X139941-CN_01c0b39bda0a5b65de9414d49f481f89.pdf?t=202512300916>) |
 | **N-甲基吗啉**<br>CAS 109-02-4 | 阿拉丁 M104642，&gt;99%（GC）<br>[中文 SDS](<https://www.chemicalbook.com/UploadFile/ProductDoc/2026-02-25/202602250220282591387.pdf>) |
 | **甲醛**<br>分析纯<br>CAS 50-00-0 | 核对浓度与稳定剂。<br>赛默飞 A16163，37% 甲醛水溶液，含 7–8% 甲醇<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA16163~~PDF~~MTR~~CGV4~~CN~~2024-05-08+15%3A34%3A16~~%3F%3F++37%25+w%2Fw+%3F%3F%3F++%3F+7-8%25+%3F%3F%3F%3F%3F%3F~~>) |
 | **甲酰胺**<br>CAS 75-12-7 | 阿拉丁 F778149，≥99.5%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/F778149-CN_0419bf6e5ecbe8fe3baa49322bac7c7a.pdf?t=202601020138>) |
-| **二甲基二烯丙基氯化铵**<br>原填 CAS 7398-698-8 | 原表编号有误。请按瓶签货号和实际浓度查询。<br>[SDS 查询](#厂商查询) |
+| **二甲基二烯丙基氯化铵**<br>原填 CAS 7398-698-8 | 原表 CAS 格式有误。该文件不适用于低浓度水溶液。<br>[Santa Cruz SC-239675 · 纯度大于 98% · CAS 7398-69-8 · 英文 SDS](<https://datasheets.scbt.com/sds/aghs/en/sc-239675.pdf>) |
 | **二甲亚砜**<br>分析纯<br>CAS 67-68-5 | 阿拉丁 D103277，分子生物学级 ≥99.9%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/D103277-CN_3ba852443d9a4f05a1a331ae98a95c4d.pdf?t=202510250753>) |
 | **N,N-二甲氨基乙二胺**<br>CAS 108-00-9 | **候选**<br>名称写法存疑，按原 CAS 提供候选。<br>默克 803779，N,N-二甲基乙二胺<br>[中文 SDS](<https://www.merckmillipore.com/Web-CN-Site/zh_CN/-/CNY/ShowDocument-File?Country=CN&DocumentId=803779_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=534861&Language=ZH&Origin=null&ProductSKU=MDA_CHEM-803779>) |
 | **三氟乙酸**<br>分析纯<br>CAS 76-05-1 | 阿拉丁 T281759，99%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/T281759-CN_f21319cc485f8b513d66e79e2fd24188.pdf?t=202511171819>) |
@@ -54,7 +54,7 @@
 | **二氯甲烷**<br>分析纯<br>CAS 75-09-2 | 阿拉丁 D433560，基础级<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/D433560-CN_f73a3348f3d0b34a199e7542730a9aa5.pdf?t=202510182202>) |
 | **正丁醇**<br>分析纯<br>CAS 71-36-3 | 阿拉丁 B433378，正丁醇，制备用<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/B433378-CN_1d74dddca4673b01c38dcf66a6b8a685.pdf?t=202601182011>) |
 | **苯**<br>分析纯<br>CAS 71-43-2 | 默克 101782，苯 EMPLURA<br>[中文 SDS](<https://www.merckmillipore.com/INTERSHOP/web/WFS/Merck-GB-Site/en_US/-/GBP/ShowDocument-File?Country=CN&DocumentId=101782_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=311684&Language=ZH&Origin=PDP&ProductSKU=MDA_CHEM-101782>) |
-| **通用型组织固定液** | 按固定液的品牌、货号和配方查询。<br>[SDS 查询](#厂商查询) |
+| **通用型组织固定液** | 配方未注明。仅当瓶签为 4% 多聚甲醛 PBS 溶液时参考。<br>[Australian Biostain APAF · 4% 多聚甲醛 · 英文 SDS](<https://www.chemsupply.com.au/uploads/sds/3CHPH.pdf>) |
 | **石油醚（90-120℃）**<br>分析纯<br>CAS 8032-32-4 | RCI Labscan，沸程 90–120 ℃<br>[英文 SDS](<https://www.rcilabscan.com/wp-content/uploads/2019/11/SDS-ENG-01022023-Petroleum-Ether-90-120.pdf>) |
 | **石油醚（60-90℃）**<br>分析纯<br>CAS 8032-32-4 | 江苏强盛，沸程 60–90 ℃<br>[中文 SDS](<https://19968678.s21i.faiusr.com/61/ABUIABA9GAAgt5eurAYolaWe5QQ.pdf>) |
 | **乙醚**<br>分析纯<br>CAS 60-29-7 | 核对稳定剂。<br>阿拉丁 D1506342，≥99%，含乙醇稳定剂<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/D1506342-CN_666e27efa7559c2f422c50f09e142f93.pdf?t=202512261408>) |
@@ -122,10 +122,10 @@
 | **3A分子筛**<br>CAS 308080-99-1 | 阿拉丁 M299538，3 Å<br>[中文 SDS](<https://aladdin-for-icloud-store.oss-cn-hangzhou.aliyuncs.com/aladdin/pdp/sds/cn/M299538-CN_a3d322b888efc8921f6a05d6182cd8d7.pdf?t=202310061124>) |
 | **4A分子筛**<br>CAS 70955-01-0 | 乐研，4 Å 已活化球状<br>[中文 SDS](<https://file.leyan.com/proPdf/1199702/70955-01-0-Molecular-sieves-4A-beads-SDS-CN-Leyan.pdf>) |
 | **L-色氨酸**<br>CAS 73-22-3 | Millipore 1.08374<br>[中文 SDS](<https://www.merckmillipore.com/Web-AR-Site/en_US/-/USD/ShowDocument-File?Country=CN&DocumentId=108374_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=385399&Language=ZH&Origin=null&ProductSKU=MDA_CHEM-108374>) |
-| **氯化氟碱**<br>原填 CAS 67-48-1 | 品名与原填 CAS 不符。请按瓶签货号查询。<br>[SDS 查询](#厂商查询) |
+| **氯化氟碱**<br>原填 CAS 67-48-1 | 品名与编号冲突。67-48-1 对应氯化胆碱，不能据此判定瓶内物质。 |
 | **盐酸胍**<br>CAS 50-01-1 | 阿拉丁 G108674<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/G108674-CN_1741d3d2a0894f903cb8a2924ea0df27.pdf?t=202604161943>) |
 | **2-甲基吡啶硼烷复合物**<br>CAS 3999-38-0 | 乐研 1031901<br>[中文 SDS](<https://file.leyan.com/proPdf/1031901/3999-38-0-Pic-BH3-SDS-CN-Leyan.pdf>) |
-| **氯化氟胆碱**<br>原填 CAS 999-81-5 | 品名与原填 CAS 不符。请按瓶签货号查询。<br>[SDS 查询](#厂商查询) |
+| **氯化氟胆碱**<br>原填 CAS 999-81-5 | 品名与编号冲突。999-81-5 对应矮壮素，不能据此判定瓶内物质。 |
 | **聚季铵盐-10**<br>CAS 81859-24-7 | Haihang Industry<br>[英文 SDS](<https://haihangchem.com/wp-content/uploads/2021/01/MSDS-of-Polyquaternium-10-cas-81859-24-7.pdf>) |
 | **1-(2-嘧啶基)哌嗪**<br>CAS 20980-22-7 | Thermo Fisher L15884<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/results.aspx?LANGUAGE=d__CN&PLANT=d__ALF&SKU=ALFAAL15884&SUBFORMAT=d__CGV4&page=NewSearch>) |
 | **3-氨基吡啶**<br>CAS 462-08-8 | Thermo Fisher A13216<br>[英文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA13216~~PDF~~MTR~~CGV4~~EN~~2026-07-25+23%3A34%3A59~~3-Aminopyridine~~>) |
@@ -135,9 +135,9 @@
 | **吗啉乙磺酸（MES）**<br>CAS 145224-94-8 | 该 CAS 对应一水合物。<br>阿拉丁 M105074，MES 一水合物<br>[中文 SDS](<https://aladdin-for-icloud-store.oss-cn-hangzhou.aliyuncs.com/aladdin/pdp/sds/cn/M105074-CN_0b13b2735edfd79e3815aceefe62f468.pdf?t=202312030601>) |
 | **4-氨苯基硼酸盐酸盐**<br>CAS 80460-73-7 | 阿拉丁 A120027，盐酸盐，含不等量酸酐<br>[英文 SDS](<https://aladdinsci-bucket.s3.ap-northeast-2.amazonaws.com/msds/A120027M.pdf>) |
 | **聚丙烯腈**<br>CAS 25014-41-9 | 阿拉丁 P303200<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/P303200-CN_7f58a811d2b520c25cf53b105454bf5a.pdf?t=202508181930>) |
-| **TBS（记录一）** | 按瓶签全名、配方和倍数查询。<br>[SDS 查询](#厂商查询) |
-| **TBS（记录二）** | 按瓶签全名、配方和倍数查询。<br>[SDS 查询](#厂商查询) |
-| **SDS** | 按瓶签全名、物态和浓度查询。<br>[SDS 查询](#厂商查询) |
+| **TBS（记录一）** | 仅当瓶签全名为 Tris 缓冲盐水时，按倍数选择。<br>[Fisher BP2472-1 · 1× · 英文 SDS](<https://www.fishersci.com/store/msds?countryCode=US&language=en&partNumber=BP24721>)<br>[Fisher BP2471-1 · 10× · 英文 SDS](<https://assets.thermofisher.cn/directwebviewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__FSH&SKU=FSHBP2471&SUBFORMAT=d__CGV4&page=NewSearch>) |
+| **TBS（记录二）** | 仅当瓶签全名为 Tris 缓冲盐水时，按倍数选择。<br>[Fisher BP2472-1 · 1× · 英文 SDS](<https://www.fishersci.com/store/msds?countryCode=US&language=en&partNumber=BP24721>)<br>[Fisher BP2471-1 · 10× · 英文 SDS](<https://assets.thermofisher.cn/directwebviewer/private/results.aspx?LANGUAGE=d__EN&PLANT=d__FSH&SKU=FSHBP2471&SUBFORMAT=d__CGV4&page=NewSearch>) |
+| **SDS** | 缩写不能唯一确定成分。仅当瓶签全名为十二烷基硫酸钠（CAS 151-21-3）时，按剂型选择。<br>[阿拉丁 S108350 · 固体 ≥99% · 中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/S108350-CN_8f92aac127f123237597270e1b6ac68c.pdf?t=202512131154>)<br>[Teknova S0288 · 10% 溶液 · 英文 SDS](<https://teknova-sds.s3.us-west-1.amazonaws.com/S0288.pdf>) |
 | **三（羟甲基）氨基甲烷（Tris）**<br>CAS 77-86-1 | 阿拉丁 T110599<br>[中文 SDS](<https://aladdin-for-icloud-store.oss-cn-hangzhou.aliyuncs.com/aladdin/pdp/sds/cn/T110599-CN_81bf90ae46c2f8706dbc657750d94161.pdf?t=202401181218>) |
 | **聚乙烯吡咯烷酮（PVP-40）**<br>CAS 9003-39-8 | MP Biomedicals 195451，PVP 40<br>[英文 SDS](<https://www.mpbio.com/media/document/infor/1/9/5/4/5/1/MP_MSDS_195451_US_EN.pdf>) |
 | **柠檬酸钾**<br>CAS 7778-49-6 | 泰坦科技 82815A，无水柠檬酸钾<br>[中文 SDS](<https://www.tansoole.com/upload/file/msdslabel/82815E-MSDS-CN.pdf>) |
@@ -164,7 +164,7 @@
 | **葡聚糖**<br>CAS 9004-54-0 | MP Biomedicals 101508，35–50 kDa<br>[中文 SDS](<https://www.mpbio.com/media/document/infor/1/0/1/5/0/8/MP_MSDS_101508_CN_ZH-CN.pdf>) |
 | **普鲁卡因胺**<br>HPLC<br>CAS 51-06-9 | ChemScene CS-W009100，游离碱<br>[英文 SDS](<https://www.chemscene.com/quality-control.html?q=MSDS%2FMSDS%23USA%23CS%23CS-W009100.pdf>) |
 | **粘蛋白**<br>CAS 84195-52-8 | Millipore 499643，牛颌下腺来源<br>[中文 SDS](<https://www.merckmillipore.com/Web-INTL-Site/en_US/-/USD/ShowDocument-File?Country=CN&DocumentId=499643_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=354796851&Language=ZH&Origin=PDP&ProductSKU=EMD_BIO-499643>) |
-| **IgG** | 按物种来源、制剂和货号查询。<br>[SDS 查询](#厂商查询) |
+| **IgG** | 物种及制剂不详。以下文件仅适用于所列纯化人 IgG。<br>[MP Biomedicals 55908 · 纯化人 IgG · 英文 SDS](<https://www.mpbio.com/media/document/infor/5/5/9/0/8/MP_MSDS_55908_US_EN.pdf>) |
 | **RNase B**<br>CAS 9001-99-4 | Worthington，牛胰 RNase B，见合并 SDS 第 3 页<br>[英文 SDS](<https://www.worthington-biochem.com/sites/default/files/2025-12/WBC_SDS_Rev_12.12_1.pdf>) |
 | **盐酸普鲁卡因胺**<br>CAS 614-39-1 | LGC MM0550.00，盐酸盐（繁中）<br>[中文 SDS](<https://www.lgcstandards.com/medias/sys_master/root/h13/h57/11087598944286/new-SDS_MM0550.00_ST-WB-MSDS-2610296-1-1-1/new-SDS-MM0550.00-ST-WB-MSDS-2610296-1-1-1.PDF>) |
 | **甲酸铵**<br>LC-MS级<br>CAS 540-69-2 | 阿拉丁 A100185，色谱级 ≥99%<br>[中文 SDS](<https://aladdin-for-icloud-store.oss-cn-hangzhou.aliyuncs.com/aladdin/pdp/sds/cn/A100185-CN_a540d89b37036d781c300fe85c9c27a4.pdf?t=202312082158>) |
@@ -189,7 +189,7 @@
 | **人血清白蛋白**<br>CAS 70024-90-7 | MP Biomedicals 191349，人血清白蛋白<br>[中文 SDS](<https://www.mpbio.com/media/document/infor/1/9/1/3/4/9/MP_MSDS_191349_CN_ZH.pdf>) |
 | **2,2,6,6-四甲基哌啶-1-氧自由基（TEMPO）**<br>CAS 2564-83-2 | Thermo Fisher A12733，TEMPO 自由基<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA12733~~PDF~~MTR~~CGV4~~CN~~2026-07-24+15%3A21%3A21~~2+2+6+6-%3F%3F%3F%3F%3F%3F%3F%3F~~>) |
 | **N-羟基琥珀酰亚胺（NHS）**<br>CAS 6066-82-6 | Thermo Fisher A10312，N-羟基丁二酰亚胺<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA10312~~PDF~~MTR~~CGV4~~CN~~2026-10-05+06%3A36%3A15~~N-%3F%3F%3F%3F%3F%3F%3F~~>) |
-| **2-氰基-4-羟基** | 原表品名不完整。请使用瓶签全名或货号查询。<br>[SDS 查询](#厂商查询) |
+| **2-氰基-4-羟基** | 原名不完整。仅当瓶签全名为 α-氰基-4-羟基肉桂酸且 CAS 为 28166-41-8 时参考。<br>[Cayman 15254 · α-CHCA · 英文 SDS](<https://cdn.caymanchem.com/cdn/msds/15254m.pdf>) |
 | **PNGase F** | NEB P0704，PNGase F，需核对缓冲液与配方<br>[中文 SDS](<https://www.neb.com/-/media/c3312065fae9479a9ebff59558f03a36.pdf?hash=BB8BB6D4E51B9E8D3D4606BDC7B85078&rev=d8135d8909ff40d7ae5467b789bf515d>) |
 | **α1-酸性糖蛋白**<br>CAS 66455-27-4 | 历史版本，需向厂家核实最新版。<br>Sigma-Aldrich G9885，人血浆来源，2019 年版<br>[英文 SDS](<https://nmu-mi.safecollegessds.com/document/repo/a6f62aee-f836-4a9f-bf97-51e861064499#page=1>) |
 | **四甲基硅烷**<br>CAS 75-76-3 | Thermo Fisher A13148<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA13148~~PDF~~MTR~~CGV4~~CN~~2026-07-23+10%3A46%3A58~~%3F%3F%3F%3F%3F~~>) |
@@ -201,9 +201,9 @@
 | 试剂与规格 | 参考产品与说明书 |
 | --- | --- |
 | **乙酸**<br>CAS 64-19-7 | **候选**<br>核对原液浓度。<br>阿拉丁 A116174，冰乙酸 ≥99.9%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/A116174-CN_135badf76f05e88ee2736ec58f08089b.pdf?t=202611112247>) |
-| **丽春红染料** | 按染料型号、溶剂和浓度查询。<br>[SDS 查询](#厂商查询) |
+| **丽春红染料** | 仅当瓶签为丽春红 S（Ponceau S）时，按产品形态选择。<br>[赛默飞 BP103-10 · 丽春红 S 粉末 · 中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ACRBP103~~PDF~~MTR~~CGV4~~CN~~2026-08-10+10%3A55%3A01~~%3F%3F%3F+S~~>)<br>[Labbox PONC-S0B · 丽春红 S 溶液 · 英文 SDS](<https://labbox.it/wp-content/uploads/FDS/SDS_EN_10589.pdf>) |
 | **N-羟基琥珀酰亚胺（NHS）**<br>CAS 6066-82-6 | Thermo Fisher A10312，N-羟基丁二酰亚胺<br>[中文 SDS](<https://assets.thermofisher.com/DirectWebViewer/private/document.aspx?prd=ALFAAA10312~~PDF~~MTR~~CGV4~~CN~~2026-10-05+06%3A36%3A15~~N-%3F%3F%3F%3F%3F%3F%3F~~>) |
-| **异丙胺**<br>分析纯<br>原填 CAS 73-31-0 | 原表编号有误。请按瓶签名称和货号查询。<br>[SDS 查询](#厂商查询) |
+| **异丙胺**<br>分析纯<br>原填 CAS 73-31-0 | 原表 CAS 校验未通过。以下为按品名找到的参考产品。<br>[上海泰坦 81136A · 异丙胺 99% · CAS 75-31-0 · 中文 SDS](<https://www.tansoole.com/upload/file/msdslabel/81136A-MSDS-CN.pdf>) |
 | **Pronase**<br>CAS 9036-06-0 | Millipore 537088，灰色链霉菌来源<br>[中文 SDS](<https://www.merckmillipore.com/Web-AT-Site/en_US/-/EUR/ShowDocument-File?Country=CN&DocumentId=537088_SDS_CN_ZH.PDF&DocumentType=MSD&DocumentUID=8250993&Language=ZH&Origin=null&ProductSKU=EMD_BIO-537088>) |
 | **氨水**<br>ACS级<br>CAS 1336-21-6 | 核对浓度。<br>阿拉丁 A112080，氨水 28%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/A112080-CN_d96dc84790ad499c8333977aba54a185.pdf?t=202605170822>) |
 | **碘甲烷**<br>CAS 74-88-4 | MREDA，碘甲烷<br>[中文 SDS](<https://www.mreda.com.cn/upload/0230/74-88-4.pdf>) |
@@ -216,15 +216,15 @@
 
 | 试剂与规格 | 参考产品与说明书 |
 | --- | --- |
-| **硼酸缓冲液（0.2 mol/L）** | 选择相同浓度、配方和 pH 的产品。<br>[SDS 查询](#厂商查询) |
-| **MEE NEAA** | 按瓶签上的产品全名、规格和货号查询。<br>[SDS 查询](#厂商查询) |
+| **硼酸缓冲液（0.2 mol/L）** | [和为 Codow CD465510 · 0.2 mol/L，pH 9.0 · 中文 SDS](<https://www.howeipharm.com/zh/sds/codow/CD465510>) |
+| **MEE NEAA** | 原表写作 MEE，以下文件仅适用于标签为 MEM NEAA 100× 的产品。<br>[Capricorn NEAA-B · MEM 非必需氨基酸 100× · 英文 SDS](<https://www.capricorn-scientific.com/capricorn/documents/msds/Cell%20Culture%20Reagents/Safety-Data-Sheet_NEAA.pdf>) |
 | **丙酮酸钠（Sodium pyruvate）** | **候选**<br>需确认是固体还是溶液。<br>Millipore TMS-005-C，丙酮酸钠溶液 100 mmol/L<br>[英文 SDS](<https://www.merckmillipore.com/Web-BR-Site/pt_BR/-/BRL/ShowDocument-File?Country=IE&DocumentId=638130_SDS_IE_EN.PDF&DocumentType=MSD&DocumentUID=339300445&Language=EN&Origin=null&ProductSKU=MM_NF-TMS-005-C>) |
 | **glutamax** | Thermo Fisher 35050061，GlutaMAX 100×<br>[英文 SDS](<https://documents.thermofisher.com/TFS-Assets/LSG/SDS/35050061_MTR-NALT_EN.pdf>) |
-| **PBS（低内毒素缓冲液）** | 按厂商货号、倍数和缓冲液配方查询。<br>[SDS 查询](#厂商查询) |
-| **硼酸硼砂缓冲液（0.5 mol/L）** | 按瓶签货号和缓冲液配方查询。<br>[SDS 查询](#厂商查询) |
+| **PBS（低内毒素缓冲液）** | [Serana PBS-001-500ML · 低内毒素 PBS，不含钙、镁和酚红 · 英文 SDS](<https://www.serana-europe.info/MSDS2/MSDS-PBS-001-500ML.pdf>) |
+| **硼酸硼砂缓冲液（0.5 mol/L）** | [bioWORLD 40220025 · 0.5 mol/L，pH 8.0 · 英文 SDS](<https://www.bio-world.com/site/accounts/masterfiles/MSDS/MS-40220025.pdf>) |
 | **细胞染色缓冲液** | 需核对厂家和配方。<br>STEMCELL 300-0452，活细胞染色缓冲液<br>[英文 SDS](<https://cdn.stemcell.com/media/files/msds/10000013117-SDS_1_0.pdf>) |
 | **MES buffer（0.1 mol/L）** | Carterra，MES 0.1 mol/L<br>[英文 SDS](<https://carterra-bio.com/wp-content/uploads/2025/06/SDS-102-0.1-M-MES-SDS.pdf>) |
-| **WB（一抗及二抗稀释液）** | 分别查询一抗稀释液和二抗稀释液的货号。<br>[SDS 查询](#厂商查询) |
+| **WB（一抗及二抗稀释液）** | 本文件对应一抗和二抗通用稀释液，不能代替两种独立配方的说明书。<br>[G-Biosciences 786-679 · Swift Western Diluent · 英文 SDS](<https://cdn.gbiosciences.com/pdfs/msds/786-679_msds_EN.pdf>) |
 | **1640培养基** | Wisent 350-025，RPMI 1640 1×<br>[英文 SDS](<https://www.wisentbioproducts.com/wp-content/uploads/2023/08/350-025-EN.pdf>) |
 | **1×PBS缓冲液** | Thermo Fisher BP2438，PBS 1×<br>[英文 SDS](<https://assets.thermofisher.cn/DirectWebViewer/private/document.aspx?prd=FSHBP2438~~PDF~~MTR~~CGV4~~EN~~2025-08-14+16%3A36%3A24~~Phosphate+Buffered+Saline+Solution~~>) |
 | **DMEM培养基** | Wisent 319-010，DMEM 1×<br>[英文 SDS](<https://www.wisentbioproducts.com/wp-content/uploads/2023/07/319-010-EN.pdf>) |
@@ -235,7 +235,7 @@
 
 | 试剂与规格 | 参考产品与说明书 |
 | --- | --- |
-| **二甲胺（in methanel）**<br>原填 CAS 124-40-3 | 按瓶签标注的溶剂、浓度和货号查询。<br>[SDS 查询](#厂商查询) |
+| **二甲胺（in methanel）**<br>原填 CAS 124-40-3 | 原表溶剂拼写不明确。仅当瓶签注明甲醇为溶剂、二甲胺浓度为 2 mol/L 时参考。<br>[Thermo Fisher 37026 · 二甲胺甲醇溶液 · 英文 SDS](<https://static.cymitquimica.com/products/AC/pdf/sds-37026.pdf>) |
 | **次氯酸钠溶液**<br>分析纯<br>CAS 7681-52-9 | 核对有效氯含量。<br>阿拉丁 S101636，有效氯 6%–14%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/S101636-CN_f08ad68358db4c2ca731b24cbef0fda8.pdf?t=202511060859>) |
 | **脱脂奶粉** | Cell Signaling Technology 9999，脱脂奶粉<br>[英文 SDS](<https://media.cellsignal.com/s3sds/9999-sds-EN-20231025172537.pdf>) |
 | **氨水**<br>色谱级<br>CAS 1336-21-6 | 核对浓度。<br>阿拉丁 A112080，氨水 28%<br>[中文 SDS](<https://ald-pub-files.oss-cn-shanghai.aliyuncs.com/aladdin/pdp/sds/cn/A112080-CN_d96dc84790ad499c8333977aba54a185.pdf?t=202605170822>) |
@@ -256,9 +256,9 @@
 | **stem cell 磁珠分选试剂盒** | **仅组分**<br>仅 D2 磁珠，需另查整盒。<br>STEMCELL 19650，EasySep D2<br>[英文 SDS](<https://cdn.stemcell.com/media/files/msds/DX21057-SDS_3_1_0.pdf>) |
 | **Pan B 细胞分选试剂盒** | **仅组分**<br>仅富集混合物，需另查整盒。<br>STEMCELL 19514C / 19554C<br>[英文 SDS](<https://www.stemcell.com/media/files/msds/DX22807-SDS_1_0_0.pdf>) |
 | **RBC Lysis Buffer（10×）** | Cayman 601077，红细胞裂解液 10×<br>[英文 SDS](<https://cdn.caymanchem.com/cdn/msds/601077m.pdf>) |
-| **排毒养肝宝** | 请按包装上的品牌和产品全名向生产商索取安全资料。<br>[SDS 查询](#厂商查询) |
-| **mouse CD45/CD4/CD8** | 组合装按套装货号查询，单品按各自货号查询。<br>[SDS 查询](#厂商查询) |
-| **斯旺森小蓟胶囊（Swanson）** | 请按包装上的产品编号向 Swanson 索取安全资料。<br>[SDS 查询](#厂商查询) |
+| **排毒养肝宝** | 缺少品牌及产品编号，无法确定成品配方。 |
+| **mouse CD45/CD4/CD8** | 以下是三种单独的抗小鼠抗体，各文件只涵盖标明的货号，不适用于混合制剂。<br>[STEMCELL 60030PE · 抗 CD45，30-F11 · 英文 SDS](<https://www.stemcell.com/media/files/msds/DX22699-SDS_1_0_0.pdf>)<br>[STEMCELL 100-1604 · 抗 CD4，GK1.5 · 英文 SDS](<https://www.stemcell.com/media/files/pis/10000026975-SDS_1_0.pdf>)<br>[STEMCELL 60023 · 抗 CD8a，53-6.7 · 英文 SDS](<https://www.stemcell.com/media/files/msds/DX22607-SDS_1_0_0.pdf>) |
+| **斯旺森小蓟胶囊（Swanson）** | 名称无法唯一识别胶囊配方，未找到对应成品的厂商 SDS。 |
 | **NESP(EPO)** | **候选**<br>核实具体药品和剂型。<br>Amgen，Aranesp 达依泊汀 α<br>[英文 SDS](<https://www.msds.amgen.com/-/media/Themes/Amgen/msds-amgen-com/msds-amgen-com/documents/aranesp_safety_data_sheet.PDF>) |
 
 [返回柜位索引](#柜位索引)
@@ -277,17 +277,17 @@
 | **嗜热蛋白酶** | **候选**<br>请核对 Thermolysin 的酶种和制剂。<br>Sigma-Aldrich，Thermolysin<br>[英文 SDS](<https://cn.canbipharm.com/uploads/chemicals/pdf/Sigma-Aldrich9073-78-3.pdf>) |
 | **山羊抗鼠IgG hrp** | Cayman 10004302，山羊抗小鼠 IgG HRP<br>[英文 SDS](<https://cdn.caymanchem.com/cdn/msds/10004302m.pdf>) |
 | **山羊抗兔IgG hrp** | Cayman 10004301，山羊抗兔 IgG HRP<br>[英文 SDS](<https://cdn.caymanchem.com/cdn/msds/10004301m.pdf>) |
-| **PD-1** | 按瓶签区分蛋白、抗体或其他制剂，再按货号查询。<br>[SDS 查询](#厂商查询) |
-| **EPOR-CD131 Heterodimer** | 按蛋白制剂的厂家和产品货号查询。<br>[SDS 查询](#厂商查询) |
+| **PD-1** | 靶标名称不能区分抗原与抗体，请按瓶签产品类型选用。<br>[Novus NBP2-61625PEP · PD-1 重组蛋白抗原 · 英文 SDS](<https://resources.rndsystems.com/products/documents/sds/NBP2-61625PEP.pdf>)<br>[CST 43248 · 抗 PD-1 鼠单抗 EH33 · 英文 SDS](<https://media.cellsignal.com/sds/43248/aghs/en/43248-sds-aghs-en.pdf>) |
+| **EPOR-CD131 Heterodimer** | 未找到与该制剂相符的公开厂家 SDS，单个蛋白的说明书不适用于异二聚体。 |
 | **PNGase F** | NEB P0704，PNGase F，需核对缓冲液与配方<br>[中文 SDS](<https://www.neb.com/-/media/c3312065fae9479a9ebff59558f03a36.pdf?hash=BB8BB6D4E51B9E8D3D4606BDC7B85078&rev=d8135d8909ff40d7ae5467b789bf515d>) |
-| **JW-BSA...** | 按样品完整编号向提供方索取对应的安全资料。<br>[SDS 查询](#厂商查询) |
+| **JW-BSA...** | 样品编号不完整，无法确定组成。 |
 | **FBS（胎牛血清）** | 需分别核实各品牌和等级。<br>Capricorn，胎牛血清<br>[英文 SDS](<https://www.capricorn-scientific.com/capricorn/documents/msds/Sera/Safety-Data-Sheet_FBS.pdf>) |
 | **正常人血清** | Millipore S1-M，正常人血清<br>[英文 SDS](<https://www.merckmillipore.com/Web-HK-Site/en_US/-/USD/ShowDocument-File?Country=SG&DocumentId=637810_SDS_SG_EN.PDF&DocumentType=MSD&DocumentUID=352715239&Language=EN&Origin=null&ProductSKU=MM_NF-S1-100ML>) |
 | **α-2，3神经氨酸酶 S** | NEB P0743，α2-3 Neuraminidase S<br>[英文 SDS](<https://www.neb.com/en/-/media/33c2a0cfee254558b46d1b2cfb7cf0ed.pdf>) |
-| **LYSN 蛋白酶** | 按酶制剂的品牌、货号和保存液配方查询。<br>[SDS 查询](#厂商查询) |
-| **CD64** | 按瓶签上的产品类型和货号查询。<br>[SDS 查询](#厂商查询) |
-| **Pronase K** | 按标签上的酶全名和产品货号查询。<br>[SDS 查询](#厂商查询) |
-| **PyAOP**<br>原填 CAS 155311-83-0 | 原表编号有误。请按瓶签名称和货号查询。<br>[SDS 查询](#厂商查询) |
+| **LYSN 蛋白酶** | 未找到可核实的 Lys-N 制剂 SDS。Lys-C 属于另一种酶。 |
+| **CD64** | CD64 仅为靶标名。以下文件只适用于标明的抗人 CD64 抗体。<br>[R&amp;D Systems AF1257T · 抗人 CD64 多抗，Alexa Fluor 594 · 英文 SDS](<https://resources.rndsystems.com/pdfs/msds/AF1257T.pdf>) |
+| **Pronase K** | 名称无法唯一识别酶种，Pronase 和 Proteinase K 的说明书不可互用。 |
+| **PyAOP**<br>原填 CAS 155311-83-0 | 原表 CAS 校验未通过。以下为按品名找到的参考产品。<br>[Millipore 8.51221 · PyAOP · CAS 156311-83-0 · 英文 SDS](<https://www.merckmillipore.com/Web-INTL-Site/en_US/-/USD/ShowDocument-File?Country=CY&DocumentId=851221_SDS_CY_EN.PDF&DocumentType=MSD&DocumentUID=4881335&Language=EN&Origin=null&ProductSKU=MDA_CHEM-851221>) |
 
 [返回柜位索引](#柜位索引)
 
@@ -295,7 +295,7 @@
 
 | 试剂与规格 | 参考产品与说明书 |
 | --- | --- |
-| **JW&amp;WWW** | 按样品代号向提供方索取对应的安全资料。<br>[SDS 查询](#厂商查询) |
+| **JW&amp;WWW** | 内部样品代号，缺少组分和配方。 |
 
 [返回柜位索引](#柜位索引)
 
@@ -304,17 +304,5 @@
 | 试剂与规格 | 参考产品与说明书 |
 | --- | --- |
 | **0.25% 胰蛋白酶 / EDTA** | 同一栏另有冰袋，资料仅对应试剂。<br>Thermo Fisher 25200056，0.25% 胰蛋白酶与 EDTA<br>[英文 SDS](<https://documents.thermofisher.com/TFS-Assets/LSG/SDS/25200056_MTR-NALT_EN.pdf>) |
-
-[返回柜位索引](#柜位索引)
-
-## 厂商查询
-
-选择与瓶签一致的厂商，按产品货号查找 SDS。
-
-- [默克 / Sigma-Aldrich](https://www.sigmaaldrich.cn/CN/zh/documents-search?tab=sds)　输入产品货号。
-- [阿拉丁](https://www.aladdin-e.com/zh_cn/customsearch/)　选择安全数据表，输入产品编号。
-- [赛默飞](https://www.thermofisher.cn/cn/zh/home/support/documents-certificates.html)　在安全数据表栏输入货号或产品名。
-
-其他品牌请向瓶签所列厂商索取说明书。内部样品和自配试剂请按样品编号向提供方索取安全资料。
 
 [返回柜位索引](#柜位索引)
